@@ -1,0 +1,14 @@
+- [x] plugin core
+- [ ] life cycle
+   - [ ] ready
+   - [ ] compiled
+   - [ ] updated
+   - [ ] generated
+- [ ] plugin api
+   - [ ] client
+   - [ ] chainWebpack
+   - [ ] enhanceDevServer
+   - [ ] extendMarkdown
+   - [ ] enhanceAppFiles
+   - [ ] outFiles
+   - [ ] extendPageData
