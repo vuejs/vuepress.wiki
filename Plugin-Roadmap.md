@@ -1,6 +1,6 @@
 - [x] plugin core
 - [ ] life cycle
-   - [ ] ready
+   - [x] ready
    - [ ] compiled
    - [ ] updated
    - [ ] generated
