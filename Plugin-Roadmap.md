@@ -3,12 +3,12 @@
    - [x] ready
    - [ ] compiled
    - [ ] updated
-   - [ ] generated
+   - [x] generated
 - [ ] plugin api
    - [ ] client
-   - [ ] chainWebpack
-   - [ ] enhanceDevServer
-   - [ ] extendMarkdown
-   - [ ] enhanceAppFiles
+   - [x] chainWebpack
+   - [x] enhanceDevServer
+   - [x] extendMarkdown
+   - [x] enhanceAppFiles
    - [ ] outFiles
-   - [ ] extendPageData
+   - [x] extendPageData
