@@ -1,8 +1,8 @@
 - [x] plugin core
 - [ ] life cycle
    - [x] ready
-   - [ ] compiled
-   - [ ] updated
+   - [ ] ~compiled~
+   - [x] updated
    - [x] generated
 - [x] plugin api
    - [x] chainWebpack
