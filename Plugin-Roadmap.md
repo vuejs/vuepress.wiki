@@ -1,5 +1,5 @@
 - [x] plugin core
-- [ ] life cycle
+- [x] life cycle
    - [x] ready
    - [ ] ~compiled~
    - [x] updated
