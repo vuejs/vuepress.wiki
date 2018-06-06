@@ -5,10 +5,11 @@
    - [ ] updated
    - [x] generated
 - [ ] plugin api
-   - [ ] client
    - [x] chainWebpack
    - [x] enhanceDevServer
    - [x] extendMarkdown
    - [x] enhanceAppFiles
    - [ ] outFiles
    - [x] extendPageData
+   - [x] clientDynamicModules
+   - [x] clientRootMixin
