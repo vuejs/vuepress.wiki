@@ -4,12 +4,12 @@
    - [ ] compiled
    - [ ] updated
    - [x] generated
-- [ ] plugin api
+- [x] plugin api
    - [x] chainWebpack
    - [x] enhanceDevServer
    - [x] extendMarkdown
    - [x] enhanceAppFiles
-   - [ ] outFiles
    - [x] extendPageData
    - [x] clientDynamicModules
    - [x] clientRootMixin
+   - [x] additionalPages
